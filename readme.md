@@ -163,13 +163,6 @@ The Keil project folder is not committed (`/Keil/` is git-ignored).
 
 ## Test results
 
-**Force sensor link.** The MCU checks the sensor's frame sequence numbers to detect lost samples:
-
-| Sensor sampling rate | Condition | Sequence numbers received | Result |
-|---|---|---|---|
-| 2000 Hz | normal operation | 252, 254, 256, … | every other frame lost |
-| 1000 Hz | receive only (no printing, no control algorithm) | 17, 18, 19, … | no frames lost |
-
 The admittance branches configure the sensor with `AT+SMPF=200` (200 Hz).
 
 **Admittance behaviour.** From the author's test notes in the commit history:
