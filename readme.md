@@ -163,8 +163,6 @@ The Keil project folder is not committed (`/Keil/` is git-ignored).
 
 ## Test results
 
-The admittance branches configure the sensor with `AT+SMPF=200` (200 Hz).
-
 **Admittance behaviour.** From the author's test notes in the commit history:
 - With ζ < 0.707 the joint overshoots when it returns to the target.
 - With ζ = 1 it returns without overshoot.
